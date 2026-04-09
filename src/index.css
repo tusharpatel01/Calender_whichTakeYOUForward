@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #e8e4de;
+    background-image:
+      radial-gradient(ellipse at 20% 0%, rgba(43, 144, 217, 0.08) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 100%, rgba(74, 124, 89, 0.06) 0%, transparent 60%);
+    min-height: 100vh;
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@layer components {
+  /* Spiral rings bar at top of calendar */
+  .rings-bar {
+    background: repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 12px,
+      #c4bdb5 12px,
+      #c4bdb5 16px,
+      transparent 16px,
+      transparent 20px
+    );
+  }
+
+  /* Day range selection backgrounds */
+  .range-fill-bar {
+    @apply absolute top-1 bottom-1 z-0 opacity-20;
+  }
+
+  /* Scrollbar hide utility */
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
